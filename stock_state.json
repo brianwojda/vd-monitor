@@ -410,7 +410,8 @@
         "https://www.beams.co.jp/item/international_gallery_beams/shirt/23110440241/?color=30": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-01T00:00:25+00:00"
         },
         "https://www.beams.co.jp/item/international_gallery_beams/shirt/23110440241/?color=79": {
             "in_stock": [
