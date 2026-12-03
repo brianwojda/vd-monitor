@@ -2,5 +2,9 @@
     "Vuja De Official": {
         "locked_since": "2026-12-02T09:20:18+00:00",
         "alerted": true
+    },
+    "Chinatown Country Club": {
+        "failing_since": "2026-12-03T11:40:18+00:00",
+        "alerted": false
     }
 }
