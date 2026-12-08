@@ -6,5 +6,29 @@
     "BEAMS (Japan)": {
         "failing_since": "2026-12-08T05:20:21+00:00",
         "alerted": false
+    },
+    "Adelaide Addition": {
+        "failing_since": "2026-12-08T05:30:30+00:00",
+        "alerted": false
+    },
+    "Why are you here?": {
+        "failing_since": "2026-12-08T05:30:30+00:00",
+        "alerted": false
+    },
+    "Addicted Seoul": {
+        "failing_since": "2026-12-08T05:30:30+00:00",
+        "alerted": false
+    },
+    "Mars": {
+        "failing_since": "2026-12-08T05:30:30+00:00",
+        "alerted": false
+    },
+    "Plus81": {
+        "failing_since": "2026-12-08T05:30:30+00:00",
+        "alerted": false
+    },
+    "Attic Sendai": {
+        "failing_since": "2026-12-08T05:30:30+00:00",
+        "alerted": false
     }
 }
