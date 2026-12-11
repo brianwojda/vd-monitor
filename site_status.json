@@ -2,5 +2,9 @@
     "Vuja De Official": {
         "locked_since": "2026-12-02T09:20:18+00:00",
         "alerted": true
+    },
+    "BEAMS (Japan)": {
+        "failing_since": "2026-12-11T04:40:21+00:00",
+        "alerted": false
     }
 }
