@@ -263,11 +263,11 @@
             "price": 842.0
         },
         "10345278570817": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52089947685185"
             ],
-            "price": 286.0
+            "price": 410.0
         },
         "10376021115201": {
             "currency": "USD",
@@ -276,55 +276,55 @@
             "price": 825.0
         },
         "10376021901633": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52230458868033"
             ],
-            "price": 793.0
+            "price": 1137.0
         },
         "10376024588609": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52230483312961",
                 "52230483345729"
             ],
-            "price": 457.0
+            "price": 655.0
         },
         "15417933234497": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67893512405313"
             ],
-            "price": 2315.0
+            "price": 3318.0
         },
         "15417933496641": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67893514207553"
             ],
-            "price": 952.0
+            "price": 1364.0
         },
         "15417933660481": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67893514600769"
             ],
-            "price": 698.0
+            "price": 1000.0
         },
         "15417934643521": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67893541765441",
                 "67893541798209"
             ],
-            "price": 539.0
+            "price": 773.0
         },
         "15417935724865": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67893549171009"
             ],
-            "price": 254.0
+            "price": 364.0
         }
     },
     "BEAMS (Japan)": {
@@ -423,84 +423,84 @@
     "Barneys Japan": {},
     "Chinatown Country Club": {
         "15545125535897": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68181098856601",
                 "68181098889369"
             ],
-            "price": 648.0
+            "price": 980.0
         },
         "15545198248089": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68181982019737",
                 "68181982052505"
             ],
-            "price": 582.0
+            "price": 880.0
         },
         "15545199329433": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68181996535961",
                 "68181996568729"
             ],
-            "price": 655.0
+            "price": 990.0
         },
         "15545202606233": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68182044901529",
                 "68182044934297"
             ],
-            "price": 569.0
+            "price": 860.0
         },
         "15545351438489": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68182830284953"
             ],
-            "price": 978.0
+            "price": 1480.0
         },
         "15545352454297": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68182833594521"
             ],
-            "price": 1004.0
+            "price": 1520.0
         },
         "15545354748057": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "68182842605721",
                 "68182850961561"
             ],
-            "price": 450.0
+            "price": 680.0
         },
         "8954694336665": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [],
-            "price": 503.0
+            "price": 755.0
         },
         "8954694729881": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "48993970389145"
             ],
-            "price": 811.0
+            "price": 1220.0
         },
         "8954695712921": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "48993975107737"
             ],
-            "price": 652.0
+            "price": 990.0
         },
         "8954696106137": {
-            "currency": "USD",
+            "currency": "AUD",
             "in_stock": [
                 "48993976975513"
             ],
-            "price": 345.0
+            "price": 524.0
         }
     },
     "Komune": {
@@ -871,50 +871,50 @@
     },
     "Mars": {
         "10095266627869": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50893818528029",
                 "50893822361885"
             ],
-            "price": 377.0
+            "price": 540.0
         },
         "10136500044061": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "51059734085917"
             ],
-            "price": 189.0
+            "price": 270.0
         },
         "10136509317405": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "51059823968541"
             ],
-            "price": 545.0
+            "price": 780.0
         },
         "10353752277277": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52767055413533"
             ],
-            "price": 314.0
+            "price": 450.0
         },
         "10355329466653": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 733.0
+            "price": 1050.0
         },
         "10404479598877": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52959578423581"
             ],
-            "price": 942.0
+            "price": 1350.0
         },
         "10404483891485": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 405.0
+            "price": 580.0
         },
         "10404486938909": {
             "currency": "USD",
@@ -923,9 +923,9 @@
             "price": 511.0
         },
         "10404491460893": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 475.0
+            "price": 680.0
         },
         "15463727825181": {
             "currency": "USD",
@@ -934,72 +934,72 @@
             "price": 2482.0
         },
         "15463826719005": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 1047.0
+            "price": 1500.0
         },
         "15545269322013": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "68085771403549"
             ],
-            "price": 1047.0
+            "price": 1500.0
         }
     },
     "Plus81": {
         "15418774290659": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67674566590691"
             ],
-            "price": 2219.4
+            "price": 3181.23
         },
         "15418774356195": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 634.12
+            "price": 908.92
         },
         "9594156318947": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 824.35
+            "price": 1181.6
         },
         "9594156351715": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 539.0
+            "price": 772.59
         },
         "9594156384483": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 412.18
+            "price": 590.8
         },
         "9661314466019": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "49708579356899"
             ],
-            "price": 760.94
+            "price": 1090.71
         },
         "9661314498787": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "49708579422435"
             ],
-            "price": 367.79
+            "price": 527.18
         },
         "9661314531555": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "49708579487971",
                 "49708579520739"
             ],
-            "price": 367.79
+            "price": 527.18
         },
         "9661314597091": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [],
-            "price": 856.06
+            "price": 1227.05
         }
     },
     "Refnet": {
@@ -1915,11 +1915,11 @@
     },
     "Why are you here?": {
         "10014449402156": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "51249214390572"
             ],
-            "price": 349.0
+            "price": 500.0
         },
         "10014459855148": {
             "currency": "USD",
@@ -1934,40 +1934,40 @@
             "price": 148.0
         },
         "10096633643308": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52012949897516",
                 "52012949930284"
             ],
-            "price": 593.0
+            "price": 850.0
         },
         "10096645341484": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52013047644460"
             ],
-            "price": 524.0
+            "price": 750.0
         },
         "10101890416940": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52041064808748"
             ],
-            "price": 1535.0
+            "price": 2200.0
         },
         "10118649348396": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52115501744428"
             ],
-            "price": 872.0
+            "price": 1250.0
         },
         "10118649643308": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52115503022380"
             ],
-            "price": 872.0
+            "price": 1250.0
         },
         "10118649970988": {
             "currency": "USD",
@@ -1976,22 +1976,22 @@
             "price": 211.0
         },
         "10118650724652": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52115509575980",
                 "52115509608748",
                 "52115509641516"
             ],
-            "price": 419.0
+            "price": 600.0
         },
         "10118650921260": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52115510591788",
                 "52115510624556",
                 "52115510657324"
             ],
-            "price": 419.0
+            "price": 600.0
         },
         "10118651707692": {
             "currency": "USD",
@@ -2000,11 +2000,11 @@
             "price": 199.0
         },
         "10118652297516": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52115541295404"
             ],
-            "price": 391.0
+            "price": 560.0
         },
         "10118652985644": {
             "currency": "USD",
@@ -2013,12 +2013,12 @@
             "price": 352.0
         },
         "10118653215020": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52115553911084",
                 "52115553943852"
             ],
-            "price": 872.0
+            "price": 1250.0
         },
         "10118653870380": {
             "currency": "USD",
@@ -2027,19 +2027,19 @@
             "price": 888.0
         },
         "10149864079660": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52358109823276",
                 "52358109856044"
             ],
-            "price": 405.0
+            "price": 580.0
         },
         "10149865783596": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52358149865772"
             ],
-            "price": 614.0
+            "price": 880.0
         },
         "10149872599340": {
             "currency": "USD",
@@ -2048,19 +2048,19 @@
             "price": 387.0
         },
         "10149876400428": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52358236930348",
                 "52358236963116"
             ],
-            "price": 838.0
+            "price": 1200.0
         },
         "10149877580076": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52358250266924"
             ],
-            "price": 1061.0
+            "price": 1520.0
         },
         "10149879251244": {
             "currency": "USD",
@@ -2069,11 +2069,11 @@
             "price": 557.0
         },
         "10149879578924": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52358259114284"
             ],
-            "price": 1326.0
+            "price": 1900.0
         },
         "10223371977004": {
             "currency": "USD",
@@ -2094,85 +2094,85 @@
             "price": 296.0
         },
         "10223376597292": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599044047148",
                 "52599044079916"
             ],
-            "price": 489.0
+            "price": 700.0
         },
         "10223385379116": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599068688684"
             ],
-            "price": 405.0
+            "price": 580.0
         },
         "10223390294316": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599077601580"
             ],
-            "price": 454.0
+            "price": 650.0
         },
         "10223392850220": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599080714540"
             ],
-            "price": 384.0
+            "price": 550.0
         },
         "10223405793580": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599146512684",
                 "52599146545452",
                 "52599146578220"
             ],
-            "price": 698.0
+            "price": 1000.0
         },
         "10223408316716": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599167746348"
             ],
-            "price": 538.0
+            "price": 770.0
         },
         "10223410774316": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599192617260",
                 "52599192650028"
             ],
-            "price": 907.0
+            "price": 1300.0
         },
         "10223413756204": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599203627308",
                 "52599203660076"
             ],
-            "price": 907.0
+            "price": 1300.0
         },
         "10223414509868": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52599204938028",
                 "52599204970796"
             ],
-            "price": 1151.0
+            "price": 1650.0
         },
         "10240827130156": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675155951916",
                 "52675155984684",
                 "52675156017452"
             ],
-            "price": 475.0
+            "price": 680.0
         },
         "10240832504108": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675175940396",
                 "52675175973164",
@@ -2180,247 +2180,247 @@
                 "52675177611564",
                 "52675177644332"
             ],
-            "price": 426.0
+            "price": 610.0
         },
         "10240833159468": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675184591148",
                 "52675184656684"
             ],
-            "price": 489.0
+            "price": 700.0
         },
         "10240833650988": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675202449708",
                 "52675202515244",
                 "52675202548012"
             ],
-            "price": 182.0
+            "price": 260.0
         },
         "10240833880364": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675209330988",
                 "52675209363756",
                 "52675209396524"
             ],
-            "price": 175.0
+            "price": 250.0
         },
         "10240834404652": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675216769324",
                 "52675216802092"
             ],
-            "price": 384.0
+            "price": 550.0
         },
         "10240836665644": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52675222536492"
             ],
-            "price": 907.0
+            "price": 1300.0
         },
         "10257541759276": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770590228780"
             ],
-            "price": 245.0
+            "price": 350.0
         },
         "10257542119724": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770595963180"
             ],
-            "price": 245.0
+            "price": 350.0
         },
         "10257543135532": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770599305516"
             ],
-            "price": 454.0
+            "price": 650.0
         },
         "10257543921964": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770602484012"
             ],
-            "price": 433.0
+            "price": 620.0
         },
         "10257544118572": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770603532588"
             ],
-            "price": 384.0
+            "price": 550.0
         },
         "10257544380716": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770604286252",
                 "52770604319020",
                 "52770604351788"
             ],
-            "price": 412.0
+            "price": 590.0
         },
         "10257544544556": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770604876076",
                 "52770604908844",
                 "52770604941612",
                 "52770605596972"
             ],
-            "price": 545.0
+            "price": 780.0
         },
         "10257545068844": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770607235372",
                 "52770607268140",
                 "52770607300908"
             ],
-            "price": 545.0
+            "price": 780.0
         },
         "10257545199916": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770608120108",
                 "52770608152876"
             ],
-            "price": 475.0
+            "price": 680.0
         },
         "10257545560364": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770609758508",
                 "52770609824044"
             ],
-            "price": 531.0
+            "price": 760.0
         },
         "10257545625900": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770610479404",
                 "52770610544940"
             ],
-            "price": 531.0
+            "price": 760.0
         },
         "10257545691436": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770613428524",
                 "52770613461292",
                 "52770613494060"
             ],
-            "price": 524.0
+            "price": 750.0
         },
         "10257545855276": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770619162924",
                 "52770619195692",
                 "52770619228460",
                 "52770624241964"
             ],
-            "price": 189.0
+            "price": 270.0
         },
         "10257546150188": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770626994476"
             ],
-            "price": 189.0
+            "price": 270.0
         },
         "10257546379564": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770631319852",
                 "52770631385388"
             ],
-            "price": 182.0
+            "price": 260.0
         },
         "10257546772780": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770644820268",
                 "52770644853036",
                 "52770644885804"
             ],
-            "price": 454.0
+            "price": 650.0
         },
         "10257546871084": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "52770648523052"
             ],
-            "price": 2546.0
+            "price": 3650.0
         },
         "10282653221164": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53141457502508",
                 "53141457535276",
                 "53141457568044",
                 "53141457600812"
             ],
-            "price": 182.0
+            "price": 260.0
         },
         "10282654368044": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53141463073068",
                 "53141463105836",
                 "53141463138604"
             ],
-            "price": 231.0
+            "price": 330.0
         },
         "10427463074092": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705903735084"
             ],
-            "price": 314.0
+            "price": 450.0
         },
         "10427463106860": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705903767852",
                 "53705903800620",
                 "53705903833388"
             ],
-            "price": 628.0
+            "price": 900.0
         },
         "10427463172396": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705903898924",
                 "53705903931692",
                 "53705903964460"
             ],
-            "price": 384.0
+            "price": 550.0
         },
         "10427463205164": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705903997228",
                 "53705904029996",
                 "53705904062764"
             ],
-            "price": 419.0
+            "price": 600.0
         },
         "10427463237932": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705904095532",
                 "53705904128300",
                 "53705904161068"
             ],
-            "price": 419.0
+            "price": 600.0
         },
         "10427463369004": {
             "currency": "USD",
@@ -2429,35 +2429,35 @@
             "price": 196.0
         },
         "10427463532844": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705905832236"
             ],
-            "price": 196.0
+            "price": 280.0
         },
         "10427463565612": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705906323756"
             ],
-            "price": 196.0
+            "price": 280.0
         },
         "10427464778028": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705910255916",
                 "53705910288684"
             ],
-            "price": 593.0
+            "price": 850.0
         },
         "10427466121516": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "53705912713516",
                 "53705912746284",
                 "53705912779052"
             ],
-            "price": 733.0
+            "price": 1050.0
         },
         "10427466776876": {
             "currency": "USD",
@@ -2472,61 +2472,61 @@
             "price": 931.0
         },
         "10462151606572": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54051887743276"
             ],
-            "price": 245.0
+            "price": 350.0
         },
         "10462287397164": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54052294918444"
             ],
-            "price": 1047.0
+            "price": 1500.0
         },
         "10472380432684": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085184061740"
             ],
-            "price": 942.0
+            "price": 1350.0
         },
         "10472381186348": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085193204012",
                 "54085193236780",
                 "54085193269548"
             ],
-            "price": 579.0
+            "price": 830.0
         },
         "10472381972780": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085197201708",
                 "54085197234476",
                 "54085197267244"
             ],
-            "price": 572.0
+            "price": 820.0
         },
         "10472382759212": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085215387948",
                 "54085215420716",
                 "54085215453484"
             ],
-            "price": 503.0
+            "price": 720.0
         },
         "10472383021356": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085216469292",
                 "54085216502060",
                 "54085216534828"
             ],
-            "price": 454.0
+            "price": 650.0
         },
         "10472385020204": {
             "currency": "USD",
@@ -2535,58 +2535,58 @@
             "price": 413.0
         },
         "10472389247276": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085233180972"
             ],
-            "price": 405.0
+            "price": 580.0
         },
         "10472392294700": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085237244204"
             ],
-            "price": 475.0
+            "price": 680.0
         },
         "10472396652844": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085245731116",
                 "54085245796652"
             ],
-            "price": 872.0
+            "price": 1250.0
         },
         "10472398225708": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085250810156",
                 "54085250842924",
                 "54085250875692"
             ],
-            "price": 593.0
+            "price": 850.0
         },
         "10472398946604": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085256544556"
             ],
-            "price": 4186.0
+            "price": 5999.0
         },
         "10472399831340": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "54085259821356",
                 "54085259854124",
                 "54085259886892"
             ],
-            "price": 838.0
+            "price": 1200.0
         },
         "15394190917932": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607719018796"
             ],
-            "price": 280.0
+            "price": 400.0
         },
         "15394194489644": {
             "currency": "USD",
@@ -2595,92 +2595,92 @@
             "price": 179.0
         },
         "15394198290732": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607737827628"
             ],
-            "price": 593.0
+            "price": 850.0
         },
         "15394203894060": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607748477228",
                 "67607748509996",
                 "67607748542764"
             ],
-            "price": 475.0
+            "price": 680.0
         },
         "15394207433004": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607757291820",
                 "67607757324588",
                 "67607757357356"
             ],
-            "price": 545.0
+            "price": 780.0
         },
         "15394212118828": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607766139180",
                 "67607766171948",
                 "67607766204716"
             ],
-            "price": 384.0
+            "price": 550.0
         },
         "15394216050988": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607772889388"
             ],
-            "price": 698.0
+            "price": 1000.0
         },
         "15394224898348": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607788421420",
                 "67607788454188"
             ],
-            "price": 768.0
+            "price": 1100.0
         },
         "15394243510572": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607863132460",
                 "67607863165228"
             ],
-            "price": 1047.0
+            "price": 1500.0
         },
         "15394254586156": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607922835756",
                 "67607922868524"
             ],
-            "price": 2546.0
+            "price": 3650.0
         },
         "15394254946604": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "67607924670764",
                 "67607924703532"
             ],
-            "price": 2442.0
+            "price": 3500.0
         },
         "9016702304556": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "47933308043564"
             ],
-            "price": 768.0
+            "price": 1100.0
         },
         "9016716755244": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "47933404643628",
                 "47933404676396"
             ],
-            "price": 768.0
+            "price": 1100.0
         },
         "9057681080620": {
             "currency": "USD",
@@ -2701,84 +2701,84 @@
             "price": 132.0
         },
         "9623561011500": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "49750064202028"
             ],
-            "price": 433.0
+            "price": 620.0
         },
         "9651210322220": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "49840892051756"
             ],
-            "price": 140.0
+            "price": 200.0
         },
         "9651213173036": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "49840900145452"
             ],
-            "price": 140.0
+            "price": 200.0
         },
         "9695070945580": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50052826759468"
             ],
-            "price": 210.0
+            "price": 300.0
         },
         "9695073763628": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50052857102636",
                 "50052867162412",
                 "50052867195180"
             ],
-            "price": 503.0
+            "price": 720.0
         },
         "9695077007660": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50052873158956",
                 "50052873191724",
                 "50052873224492"
             ],
-            "price": 349.0
+            "price": 500.0
         },
         "9695079989548": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50052887839020",
                 "50052887871788"
             ],
-            "price": 314.0
+            "price": 450.0
         },
         "9695085330732": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50052913889580",
                 "50052913922348"
             ],
-            "price": 872.0
+            "price": 1250.0
         },
         "9708434620716": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50128905273644",
                 "50128905306412",
                 "50128905339180"
             ],
-            "price": 628.0
+            "price": 900.0
         },
         "9708444582188": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50128936272172",
                 "50128936304940",
                 "50128936337708"
             ],
-            "price": 628.0
+            "price": 900.0
         },
         "9708445958444": {
             "currency": "USD",
@@ -2787,20 +2787,20 @@
             "price": 191.0
         },
         "9708447007020": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50128944103724",
                 "50128944136492"
             ],
-            "price": 628.0
+            "price": 900.0
         },
         "9708449268012": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50128955375916",
                 "50128955408684"
             ],
-            "price": 2651.0
+            "price": 3800.0
         },
         "9708466733356": {
             "currency": "USD",
@@ -2809,12 +2809,12 @@
             "price": 106.0
         },
         "9708472434988": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50129004429612",
                 "50129004495148"
             ],
-            "price": 768.0
+            "price": 1100.0
         },
         "9708480233772": {
             "currency": "USD",
@@ -2823,20 +2823,20 @@
             "price": 232.0
         },
         "9732070932780": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50209201455404",
                 "50209201488172"
             ],
-            "price": 942.0
+            "price": 1350.0
         },
         "9773262668076": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50362649215276",
                 "50362649248044"
             ],
-            "price": 2972.0
+            "price": 4260.0
         },
         "9773263880492": {
             "currency": "USD",
@@ -2845,19 +2845,19 @@
             "price": 846.0
         },
         "9868886180140": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50737557242156",
                 "50737557274924"
             ],
-            "price": 447.0
+            "price": 640.0
         },
         "9868894961964": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50737605148972"
             ],
-            "price": 447.0
+            "price": 640.0
         },
         "9868897648940": {
             "currency": "USD",
@@ -2890,20 +2890,20 @@
             "price": 195.0
         },
         "9951964332332": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "50989133693228",
                 "50989133725996",
                 "50989133758764"
             ],
-            "price": 642.0
+            "price": 920.0
         },
         "9983934464300": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "51119380398380"
             ],
-            "price": 642.0
+            "price": 920.0
         },
         "9991064584492": {
             "currency": "USD",
@@ -2918,12 +2918,12 @@
             "price": 136.0
         },
         "9991071465772": {
-            "currency": "USD",
+            "currency": "CAD",
             "in_stock": [
                 "51146809377068",
                 "51146809409836"
             ],
-            "price": 447.0
+            "price": 640.0
         }
     }
 }
