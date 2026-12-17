@@ -513,22 +513,26 @@
         "https://komune.space/shop/vuja-d%C3%A9/beige-cotton-yak-waffle-knit-hoodie-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/beige-red-cotton-silk-nep-flannel-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/black-classic-leather-belt-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/black-cotton-cashmere-flannel-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/black-fred-satin-5-pocket-trousers-ss26": {
             "in_stock": [
@@ -538,7 +542,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/black-french-moleskin-chore-jacket-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/black-hugh-waffle-knit-sweater-ss26": {
             "in_stock": [
@@ -585,12 +590,14 @@
         "https://komune.space/shop/vuja-d%C3%A9/black-vintage-cotton-hoodie-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/black-washed-cotton-corduroy-pants-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/blue-finn-wired-double-cuff-shirt-in-cotton-poplin-ss26": {
             "in_stock": [],
@@ -607,12 +614,14 @@
         "https://komune.space/shop/vuja-d%C3%A9/brown-classic-leather-belt-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/brown-cotton-linen-gabardine-m39-pants-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/brown-cotton-yak-barrett-ribbed-sweater-aw26": {
             "in_stock": [
@@ -686,7 +695,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/dark-grey-ultra-fine-merino-wool-polo-sweater-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/deerskin-kira-leather-drape-blouson-aw26": {
             "in_stock": []
@@ -699,7 +709,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/egg-plant-vintage-cotton-reworked-smock-parka-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/embossed-croc-leather-belt-ss26": {
             "in_stock": [
@@ -726,7 +737,8 @@
             ]
         },
         "https://komune.space/shop/vuja-d%C3%A9/grey-inside-out-supima-cotton-t-shirt-aw26": {
-            "in_stock": []
+            "in_stock": [],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/grey-otto-pocket-t-shirt-ss26": {
             "in_stock": [],
@@ -744,10 +756,12 @@
         "https://komune.space/shop/vuja-d%C3%A9/grey-tailored-cut-vintage-wash-jeans-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/heather-grey-vintage-cotton-hoodie-aw26": {
-            "in_stock": []
+            "in_stock": [],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/idris-wool-nylon-m65-field-jacket-komune-exclusive-aw26": {
             "in_stock": [
@@ -755,7 +769,8 @@
             ]
         },
         "https://komune.space/shop/vuja-d%C3%A9/indigo-tailored-cut-cotton-cashmere-jeans-aw26": {
-            "in_stock": []
+            "in_stock": [],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/james-relaxed-trousers-in-cotton-nep-ss26": {
             "in_stock": [],
@@ -764,7 +779,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/light-blue-tailored-cut-washed-selvedge-jeans-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/linea-studded-belt-aw26": {
             "in_stock": [],
@@ -786,7 +802,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/military-green-cotton-silk-gabardine-bomber-jacket-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/milo-trousers-ss26": {
             "in_stock": [
@@ -839,7 +856,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/salmon-navy-cotton-silk-nep-flannel-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-17T23:30:20+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/steel-suvin-cotton-rio-polar-jersey-top-aw26": {
             "in_stock": [
