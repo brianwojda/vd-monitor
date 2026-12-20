@@ -507,7 +507,8 @@
         "https://www.beams.co.jp/item/international_gallery_beams/hat/23410110241/?color=19": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-20T03:00:26+00:00"
         },
         "https://www.beams.co.jp/item/international_gallery_beams/jacket/23160291241/?color=28": {
             "in_stock": [
