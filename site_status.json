@@ -1,1 +1,6 @@
-{}
+{
+    "FFMT": {
+        "failing_since": "2026-12-22T15:50:20+00:00",
+        "alerted": false
+    }
+}

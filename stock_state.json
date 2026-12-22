@@ -559,6 +559,34 @@
         }
     },
     "Barneys Japan": {},
+    "Cedarwood": {
+        "15640162042077": {
+            "currency": "USD",
+            "in_stock": [
+                "69146125435101"
+            ],
+            "price": 464.0
+        },
+        "15640279908573": {
+            "currency": "USD",
+            "in_stock": [
+                "69147040055517"
+            ],
+            "price": 480.0
+        },
+        "15640361631965": {
+            "currency": "USD",
+            "in_stock": [
+                "69147608088797"
+            ],
+            "price": 392.0
+        },
+        "15640682791133": {
+            "currency": "USD",
+            "in_stock": [],
+            "price": 1042.0
+        }
+    },
     "Chinatown Country Club": {
         "15545125535897": {
             "currency": "USD",
