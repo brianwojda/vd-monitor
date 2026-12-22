@@ -1,1 +1,6 @@
-{}
+{
+    "Barneys Japan": {
+        "failing_since": "2026-12-22T06:20:24+00:00",
+        "alerted": false
+    }
+}
