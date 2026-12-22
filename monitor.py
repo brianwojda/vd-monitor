@@ -103,10 +103,7 @@ SITES = [
     {'name': 'Barneys Japan', 'url': 'https://onlinestore.barneys.co.jp/items?bc=05918', 'type': 'custom', 'css_selector': '.p-item-list__item'},
 
     # Loftman -> product cards in the category grid
-    {'name': 'Loftman', 'url': 'https://loftman.co.jp/shop/c/cvujade/', 'type': 'custom', 'css_selector': 'dl.block-thumbnail-t--goods'},
-
-    # FFMT (Cafe24) -> product cards in the category grid; may answer with a human check instead (see fetch_custom)
-    {'name': 'FFMT', 'url': 'https://ffmt.co.kr/category/VUJA-DE/54/', 'type': 'custom', 'css_selector': 'li[id^="anchorBoxId_"]'}
+    {'name': 'Loftman', 'url': 'https://loftman.co.jp/shop/c/cvujade/', 'type': 'custom', 'css_selector': 'dl.block-thumbnail-t--goods'}
 ]
 
 # ==========================================
@@ -549,6 +546,7 @@ def fetch_custom(site):
         raise RuntimeError(f"page unavailable (HTTP {r.status_code})")
     if '/challenge' in urlparse(str(r.url)).path:
         # Cafe24 shops redirect to a CAPTCHA page (HTTP 200), which would read as "nothing listed"
+        # (FFMT, ffmt.co.kr, does this to GitHub's runners too, so it can't be monitored)
         raise RuntimeError("blocked by the shop's human check")
 
     r.encoding = 'utf-8'
