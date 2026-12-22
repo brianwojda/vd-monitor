@@ -641,6 +641,30 @@
             "price": 346.0
         }
     },
+    "In My Book Store": {
+        "10695175667992": {
+            "currency": "JPY",
+            "in_stock": [
+                "53800264466712"
+            ],
+            "price": 83600.0
+        },
+        "10695207878936": {
+            "currency": "JPY",
+            "in_stock": [
+                "53800444952856",
+                "53800444985624"
+            ],
+            "price": 68200.0
+        },
+        "10695226753304": {
+            "currency": "JPY",
+            "in_stock": [
+                "53800552169752"
+            ],
+            "price": 149600.0
+        }
+    },
     "Komune": {
         "https://komune.space/shop/vuja-d%C3%A9/beige-cotton-linen-gabardine-m39-pants-aw26": {
             "in_stock": []
