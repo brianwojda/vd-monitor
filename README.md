@@ -1,6 +1,6 @@
 # vd-monitor
 
-Watches Vuja Dé stock across 13 retailers and posts to Discord when something new drops, restocks or gets marked down.
+Watches Vuja Dé stock across 14 retailers and posts to Discord when something new drops, restocks or gets marked down.
 
 It runs on GitHub Actions every 30 minutes, so there's no server to keep running.
 
@@ -17,7 +17,7 @@ Each alert tags @everyone once per store, however many messages it takes. Status
 
 ## Stores
 
-- **Shopify:** Adelaide Addition, Why are you here?, Refnet, Addicted Seoul, Mars, Plus81, Attic Sendai, Chinatown Country Club, Vuja De Official
+- **Shopify:** Adelaide Addition, Why are you here?, Refnet, Addicted Seoul, Mars, Plus81, Attic Sendai, Chinatown Country Club, In My Book Store, Vuja De Official
 - **Other sites:** Komune, BEAMS (Japan), Barneys Japan, Loftman
 
 ## How it works

@@ -87,6 +87,7 @@ SITES = [
     {'name': 'Plus81', 'url': 'https://www.plus81.id/en/collections/vuja-de', 'type': 'shopify'},
     {'name': 'Attic Sendai', 'url': 'https://attic-sendai.com/en/collections/vuja-de', 'type': 'shopify'},
     {'name': 'Chinatown Country Club', 'url': 'https://chinatowncountryclub.com/collections/vuja-de', 'type': 'shopify'},
+    {'name': 'In My Book Store', 'url': 'https://inmybookstore.com/collections/vuja-de', 'type': 'shopify'},
     # The brand's own store: password-locked for days before a drop (see StoreLocked)
     {'name': 'Vuja De Official', 'url': 'https://www.vujade-studio.com/collections/all', 'type': 'shopify'},
 
