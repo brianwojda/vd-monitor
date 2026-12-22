@@ -88,6 +88,7 @@ SITES = [
     {'name': 'Attic Sendai', 'url': 'https://attic-sendai.com/en/collections/vuja-de', 'type': 'shopify'},
     {'name': 'Chinatown Country Club', 'url': 'https://chinatowncountryclub.com/collections/vuja-de', 'type': 'shopify'},
     {'name': 'In My Book Store', 'url': 'https://inmybookstore.com/collections/vuja-de', 'type': 'shopify'},
+    {'name': 'Cedarwood', 'url': 'https://cedarwood.jp/collections/vuja-de', 'type': 'shopify'},
     # The brand's own store: password-locked for days before a drop (see StoreLocked)
     {'name': 'Vuja De Official', 'url': 'https://www.vujade-studio.com/collections/all', 'type': 'shopify'},
 
@@ -102,7 +103,10 @@ SITES = [
     {'name': 'Barneys Japan', 'url': 'https://onlinestore.barneys.co.jp/items?bc=05918', 'type': 'custom', 'css_selector': '.p-item-list__item'},
 
     # Loftman -> product cards in the category grid
-    {'name': 'Loftman', 'url': 'https://loftman.co.jp/shop/c/cvujade/', 'type': 'custom', 'css_selector': 'dl.block-thumbnail-t--goods'}
+    {'name': 'Loftman', 'url': 'https://loftman.co.jp/shop/c/cvujade/', 'type': 'custom', 'css_selector': 'dl.block-thumbnail-t--goods'},
+
+    # FFMT (Cafe24) -> product cards in the category grid; may answer with a human check instead (see fetch_custom)
+    {'name': 'FFMT', 'url': 'https://ffmt.co.kr/category/VUJA-DE/54/', 'type': 'custom', 'css_selector': 'li[id^="anchorBoxId_"]'}
 ]
 
 # ==========================================
@@ -543,6 +547,9 @@ def fetch_custom(site):
             time.sleep(1)
     if r.status_code != 200:
         raise RuntimeError(f"page unavailable (HTTP {r.status_code})")
+    if '/challenge' in urlparse(str(r.url)).path:
+        # Cafe24 shops redirect to a CAPTCHA page (HTTP 200), which would read as "nothing listed"
+        raise RuntimeError("blocked by the shop's human check")
 
     r.encoding = 'utf-8'
     soup = BeautifulSoup(r.text, 'html.parser')
