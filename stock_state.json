@@ -1094,6 +1094,31 @@
         },
         "https://loftman.co.jp/shop/g/g822V134114BLKOS00/": {
             "in_stock": []
+        },
+        "https://loftman.co.jp/shop/g/g822V141429LBL4400/": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://loftman.co.jp/shop/g/g822V141439BEG4400/": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://loftman.co.jp/shop/g/g822V141439BRN4400/": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://loftman.co.jp/shop/g/g822V142575BRN4600/": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://loftman.co.jp/shop/g/g822V142582BEG4600/": {
+            "in_stock": [
+                "*"
+            ]
         }
     },
     "Mars": {
