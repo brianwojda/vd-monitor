@@ -1,1 +1,6 @@
-{}
+{
+    "Loftman": {
+        "failing_since": "2026-12-23T02:30:25+00:00",
+        "alerted": false
+    }
+}
