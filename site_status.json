@@ -1,1 +1,6 @@
-{}
+{
+    "BEAMS (Japan)": {
+        "failing_since": "2026-12-24T02:00:34+00:00",
+        "alerted": false
+    }
+}
