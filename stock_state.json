@@ -484,6 +484,11 @@
                 "*"
             ]
         },
+        "https://www.beams.co.jp/item/international_gallery_beams/blouson/23180722241/?color=28": {
+            "in_stock": [
+                "*"
+            ]
+        },
         "https://www.beams.co.jp/item/international_gallery_beams/coat/23190134241/?color=19": {
             "in_stock": [
                 "*"
@@ -524,6 +529,11 @@
                 "*"
             ]
         },
+        "https://www.beams.co.jp/item/international_gallery_beams/pants/23210198241/?color=72": {
+            "in_stock": [
+                "*"
+            ]
+        },
         "https://www.beams.co.jp/item/international_gallery_beams/pants/23230567241/?color=15": {
             "in_stock": [
                 "*"
@@ -547,6 +557,26 @@
             "missing_since": "2026-12-01T00:00:25+00:00"
         },
         "https://www.beams.co.jp/item/international_gallery_beams/shirt/23110440241/?color=79": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://www.beams.co.jp/item/international_gallery_beams/shirt/23110535241/?color=72": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://www.beams.co.jp/item/international_gallery_beams/shirt/23110536241/?color=90": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://www.beams.co.jp/item/international_gallery_beams/shirt/23110536241/?color=91": {
+            "in_stock": [
+                "*"
+            ]
+        },
+        "https://www.beams.co.jp/item/international_gallery_beams/tops/23130137241/?color=20": {
             "in_stock": [
                 "*"
             ]
