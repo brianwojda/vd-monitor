@@ -764,7 +764,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/black-otto-pocket-t-shirt-ss26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-26T22:00:28+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/black-pierce-shirt-ss26": {
             "in_stock": [
@@ -842,7 +843,8 @@
         "https://komune.space/shop/vuja-d%C3%A9/cashmere-silk-rue-darted-fatigue-pants-aw26": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2026-12-26T22:00:28+00:00"
         },
         "https://komune.space/shop/vuja-d%C3%A9/coated-lambswool-hans-studded-jacket-aw26": {
             "in_stock": [
