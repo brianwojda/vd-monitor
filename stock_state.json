@@ -960,7 +960,9 @@
             ]
         },
         "https://komune.space/shop/vuja-d%C3%A9/indigo-tailored-cut-cotton-cashmere-jeans-aw26": {
-            "in_stock": []
+            "in_stock": [
+                "*"
+            ]
         },
         "https://komune.space/shop/vuja-d%C3%A9/james-relaxed-trousers-in-cotton-nep-ss26": {
             "in_stock": [],
