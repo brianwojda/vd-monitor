@@ -2,41 +2,5 @@
     "Addicted Seoul": {
         "locked_since": "2026-12-31T10:00:31+00:00",
         "alerted": true
-    },
-    "Adelaide Addition": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Why are you here?": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Mars": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Plus81": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Attic Sendai": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Chinatown Country Club": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "In My Book Store": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Cedarwood": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
-    },
-    "Vuja De Official": {
-        "failing_since": "2027-01-01T18:00:44+00:00",
-        "alerted": false
     }
 }
