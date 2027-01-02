@@ -461,7 +461,8 @@
         "https://www.beams.co.jp/item/international_gallery_beams/blouson/23180599241/?color=19": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2027-01-02T06:00:40+00:00"
         },
         "https://www.beams.co.jp/item/international_gallery_beams/blouson/23180600241/?color=19": {
             "in_stock": [
