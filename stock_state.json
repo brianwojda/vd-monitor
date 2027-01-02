@@ -482,12 +482,14 @@
         "https://www.beams.co.jp/item/international_gallery_beams/fashiongoods/23450080241/?color=19": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2027-01-02T11:00:27+00:00"
         },
         "https://www.beams.co.jp/item/international_gallery_beams/fashiongoods/23520112241/?color=19": {
             "in_stock": [
                 "*"
-            ]
+            ],
+            "missing_since": "2027-01-02T11:00:27+00:00"
         },
         "https://www.beams.co.jp/item/international_gallery_beams/hat/23410110241/?color=19": {
             "in_stock": [
